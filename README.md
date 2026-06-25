@@ -1,6 +1,6 @@
 # Quantum Entanglement Classifier via Machine Learning
 
-A mini mal Python project that trains a neural network to classify whether a two-qubit quantum state is **entangled** or **separable** using the concurrence.
+A minimal Python project that trains a neural network to classify whether a two-qubit quantum state is **entangled** or **separable** using the concurrence.
 
 ## How it works
 
