@@ -1,4 +1,13 @@
+# Python
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+
+# macOS
 .DS_Store
+
+# Project outputs
+data/
+figures/
+report/
